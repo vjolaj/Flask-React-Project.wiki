@@ -8,12 +8,8 @@ Users can use a demo log in to try the site.
 Users can't use certain features without logging in (like adding to cart/ordering and leaving reviews for restaurants).
 Logged in users are directed to the home page which displays all restaurants.
 Logged out users are directed to the landing page which also displays all restaurants.
+Logged in users have the option to manage their restaurants.
 
-2. New account creation, log in, log out - for merchant
-Merchants can sign up, log in, and log out.
-Merchants can't use certain features like ordering and leaving reviews (these are solely for the customers).
-Logged in merchants are directed to the home page which displays their restaurants.
-Logged out merchants are directed to the landing page which also displays all restaurants, where they have the option to log in as a user.
 
 3. Shopping cart - adding items, updating order, submitting order
 Feature only available for logged in users.
