@@ -78,6 +78,35 @@ Page that displays all restaurants. Sort functions along the top and left hand s
 * `GET /restaurants`
 
 
+## `/restaurants/:id`
+
+Page that displays an individual restaurant's details and menu, as well as customer reviews. Menu items have add to cart button. Clicking on a menu item opens a modal to make adjustments.
+
+### Restaurant details page
+
+* `GET /restaurants/:id`
+
+
+## `/user/checkout`
+
+Checkout page where user enters info to complete their order.
+
+### Checkout Page
+
+* `GET /user/checkout`
+
+
+## `/orders`
+
+Page that displays past orders. Reorder button available that leads to checkout page.
+
+### Orders Page
+
+* `GET /orders`
+
+
+
+
 
 
 
