@@ -66,6 +66,7 @@
   * When I enter invalid data on the edit restaurant form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
       * So that I can try again without needing to refill forms I entered valid data into.
+* A logged in user can edit their restaurants menu and items at `/items/:id/edit`
 
 ### Deleting Restaurants
 
@@ -78,7 +79,7 @@
 ### Viewing all restaurants
 
 * As a logged in user or demo-user on the `/restaurants` page, I want to be able to see:
-  * A nav bar at the top of the page with:
+  * A nav bar at the top of every page when a user is logged in with:
     * The user menu dropdown button on the left that has:
       * A `Hello <user>` message
       * Restaurant management buttons
@@ -93,4 +94,23 @@
   
 ### Viewing individual restaurants
 
-* 
+* When on the `/restaurants/:id` page we see:
+  * Image at the top with restaurant info underneath (name, rating, cuisine-type, price range)
+  * Underneath is a list of item tiles categorized by item type
+    *Each tile has an item image, name, price and a button that opens a modal for adding to cart
+      * The modal lets me adjust the quantity and add to cart
+  * Underneath the menu is a list of reviews in reverse-chronological order
+
+### Viewing cart
+
+* A logged in user can open the cart located at the top right in the nav bar from any page
+  * This shows:
+    * The restaurant name
+    * Checkout button with total price
+    * List of items with their quantity, price and buttons to edit quantity or delete
+* After clicking checkout, redirect to `/user/checkout` to add:
+  * User info
+  * Shipping details
+  * Payment details
+  * Delivery or pickup checkbox
+  * Checkout button at the bottom to complete order
