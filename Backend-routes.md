@@ -17,7 +17,7 @@
 * POST/api/restaurants/:restId/reviews
 * DELETE/api/reviews/:reviewId - delete a review
 
-##Orders
+## Orders
 
 * GET/api/orders/current - get all orders of current user as completed 
 * POST/api/orders/current - place an order based on restaurant Id
