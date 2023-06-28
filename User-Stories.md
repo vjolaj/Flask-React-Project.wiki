@@ -115,3 +115,14 @@
     * Delivery or pickup checkbox
     * Checkout button at the bottom to complete order
   * When complete, open a modal thanking customer for their order
+
+## Orders
+
+* List of past orders in reverse-chronological order
+  * Each order tile has:
+    * Restaurant image
+    * Restaurant name
+    * Number of items
+    * Order date
+    * Reorder button that redirects to checkout page
+    * Leave a review button if no review was made for that restaurant or delete if review was made
