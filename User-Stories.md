@@ -109,8 +109,9 @@
     * Checkout button with total price
     * List of items with their quantity, price and buttons to edit quantity or delete
 * After clicking checkout, redirect to `/user/checkout` to add:
-  * User info
-  * Shipping details
-  * Payment details
-  * Delivery or pickup checkbox
-  * Checkout button at the bottom to complete order
+    * User info
+    * Shipping details
+    * Payment details
+    * Delivery or pickup checkbox
+    * Checkout button at the bottom to complete order
+  * When complete, open a modal thanking customer for their order
