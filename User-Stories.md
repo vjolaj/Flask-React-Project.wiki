@@ -43,13 +43,54 @@
 ### Create Restaurant
 
 * A logged in user can create a restaurant
-  * When on the `/restaurants/new` page:
+  * When on the `/restaurants/new` form page:
     * I can submit information and populate a form to create a new restaurant.
       * So that other users can see and order from my restaurant
+  * When I enter invalid data on the new restaurant form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+      * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Viewing user's owned restaurants
 
 * A logged in user can view their owned restaurants at the `/restaurants/current` page.
-  * While on this page I can edit or delete restaurants.
+  * While on this page I can view my restaurants and edit or delete them.
+    * So that I can keep my restaurants up to date.
+  * While on this page, I can click on any of my restaurants and redirect to it's `/restaurants/:id` page.
+    * So that I can see the details of my restaurant.
+
+### Updating restaurants
+
+* As a logged in user, I want to be able to edit my restaurants by clicking an Edit button associated with the restaurant
+  * This will redirect me to the `/restaurants/:id/edit` form page.
+    * So that I can make permanent changes to my restaurant's detail or menu
+  * When I enter invalid data on the edit restaurant form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+      * So that I can try again without needing to refill forms I entered valid data into.
+
+### Deleting Restaurants
+
+* As a logged in user, I want to be able to delete my restaurants by clicking a Delete button associated with the restaurant
+  * When I'm on the `/restaurants/current` page:
+    * I can click "Delete" to permanently delete a restaurant I have posted.
+      * So that users are aware of restaurant closures
+    * After clicking delete, I want a pop-up window to appear that asks me to confirm my deletion
 
 ### Viewing all restaurants
+
+* As a logged in user or demo-user on the `/restaurants` page, I want to be able to see:
+  * A nav bar at the top of the page with:
+    * The user menu dropdown button on the left that has:
+      * A `Hello <user>` message
+      * Restaurant management buttons
+      * Past orders button
+      * User log-out button
+    * The logo to the right of the menu button that redirects to the home page
+    * In the center, will be a search bar
+    * On the top right corner, the shopping cart button that displays current order items in a modal when clicked
+  * A category filter bar that shows restaurants in that category
+  * Underneath, there is a list of all restaurants organized in tiles so that I can quickly glance at many different options
+    * These tiles will have a preview image, restaurant name, star rating, and price range
+  
+### Viewing individual restaurants
+
+* 
