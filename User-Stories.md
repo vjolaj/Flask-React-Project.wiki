@@ -43,8 +43,8 @@
 ### Create Restaurant
 
 * A logged in user can create a restaurant
-  * When on the `/restaurants/new` form page:
-    * I can submit information and populate a form to create a new restaurant.
+  * When on the `/restaurants/current` form page:
+    * I can click a button to submit information and populate a form to create a new restaurant.
       * So that other users can see and order from my restaurant
   * When I enter invalid data on the new restaurant form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
@@ -55,18 +55,18 @@
 * A logged in user can view their owned restaurants at the `/restaurants/current` page.
   * While on this page I can view my restaurants and edit or delete them.
     * So that I can keep my restaurants up to date.
-  * While on this page, I can click on any of my restaurants and redirect to it's `/restaurants/:id` page.
+  * While on this page, I can click on any of my restaurants title/address and redirect to it's `/restaurants/:id` page.
     * So that I can see the details of my restaurant.
 
 ### Updating restaurants
 
 * As a logged in user, I want to be able to edit my restaurants by clicking an Edit button associated with the restaurant
-  * This will redirect me to the `/restaurants/:id/edit` form page.
+  * This will redirect me to the `/restaurants/:id/update` form page.
     * So that I can make permanent changes to my restaurant's detail or menu
   * When I enter invalid data on the edit restaurant form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
       * So that I can try again without needing to refill forms I entered valid data into.
-* A logged in user can edit their restaurants menu and items at `/items/:id/edit`
+* A logged in user can edit their restaurants menu and add items by clicking the "Add Menu Item" button on the /restaurants/current page or the individual page of the restaurant they own.
 
 ### Deleting Restaurants
 
@@ -87,19 +87,21 @@
       * User log-out button
     * The logo to the right of the menu button that redirects to the home page
     * In the center, will be a search bar
-    * On the top right corner, the shopping cart button that displays current order items in a modal when clicked
+    * On the top right corner, the shopping cart button that displays current order items in a side panel and a "Past Orders" button.
   * A category filter bar that shows restaurants in that category
   * Underneath, there is a list of all restaurants organized in tiles so that I can quickly glance at many different options
     * These tiles will have a preview image, restaurant name, star rating, and price range
+    * To the left of restaurants, filters for price range.
+
   
 ### Viewing individual restaurants
 
 * When on the `/restaurants/:id` page we see:
   * Image at the top with restaurant info underneath (name, rating, cuisine-type, price range)
   * Underneath is a list of item tiles categorized by item type
-    *Each tile has an item image, name, price and a button that opens a modal for adding to cart
+    *Each tile has an item image, name, price and a + button that opens a modal for adding to cart
       * The modal lets me adjust the quantity and add to cart
-  * Underneath the menu is a list of reviews in reverse-chronological order
+  * Underneath the menu is a list of reviews 
 
 ### Viewing cart
 
@@ -112,9 +114,10 @@
     * User info
     * Shipping details
     * Payment details
-    * Delivery or pickup checkbox
-    * Checkout button at the bottom to complete order
-  * When complete, open a modal thanking customer for their order
+    * Delivery or pickup details
+    * Tip details
+    * Checkout button to complete order
+  * When complete, a page appears notifying user of successful checkout. 
 
 ## Orders
 
@@ -124,5 +127,5 @@
     * Restaurant name
     * Number of items
     * Order date
-    * Reorder button that redirects to checkout page
-    * Leave a review button if no review was made for that restaurant or delete if review was made
+    * Total price of order
+    * Button to visit individual restaurant page.
