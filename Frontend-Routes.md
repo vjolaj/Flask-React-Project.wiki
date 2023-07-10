@@ -11,7 +11,7 @@ This page displays what visitors will first see. Buttons for logging in and sign
 * `POST /users`
 
 
-## `/restaurants/new`
+## `restaurants/newrestaurant`
 
 This page displays a form to populate information and create their restaurant.
 
@@ -29,22 +29,17 @@ This page displays a logged in user's owned restaurants. Restaurants can be clic
 
 * `GET /restaurants/current`
 * `DELETE /restaurants/:id`
+* `DELETE /api/restaurants/:id/delete`
 
+## `/restaurants/:id/update
 
-## `/restaurants/:id/edit`
+This page displays the edit page for restaurant details
 
-Leads from edit buttons for restaurants and should display a form to edit a restaurant owned by the current user.
-
-### Restaurant edit form page
-
-* `GET /restaurants/:id/edit`
-* `PUT /restaurants/:id`
-
-
+* `PUT /api/restaurants/:id
 
 ## `/restaurants`
 
-Page that displays all restaurants. Categories along the top with a navigation bar that contains shopping cart in which to add food items. Clicking on a restaurant leads to its specific page `/restaurants/:id` to see details and menu.
+Page that displays all restaurants. Categories along the top with a navigation bar that contains shopping cart in which to add food items. Clicking on a restaurant leads to its specific page `/restaurants/:id` to see details, menu and reviews.
 
 ### Restaurant list page
 
@@ -53,7 +48,7 @@ Page that displays all restaurants. Categories along the top with a navigation b
 
 ## `/restaurants/:id`
 
-Page that displays an individual restaurant's details and menu, as well as customer reviews. Menu items have add to cart button. Clicking on a menu item opens a modal to make adjustments.
+Page that displays an individual restaurant's details and menu, as well as customer reviews. Menu items have add to cart button. Clicking on a menu item opens a modal to make adjustments to quantity.
 
 ### Restaurant details page
 
@@ -72,8 +67,8 @@ Checkout page where user enters info to complete their order.
 
 ## `/orders`
 
-Page that displays past orders. Reorder button available that leads to checkout page.
+Page that displays past orders if there are any to display.
 
 ### Orders Page
 
-* `GET /orders`
+* `GET /orders/current`
